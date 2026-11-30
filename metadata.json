@@ -1,0 +1,6 @@
+{
+  "name": "Mizan",
+  "description": "Personal AI study and voice assistant for মিজান featuring an audio-reactive holographic core, bilingual Bengali and English voice/text chat, persistent memory, study planner, and visual diagrams.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
